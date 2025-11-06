@@ -1,0 +1,4 @@
+anthropic
+openai
+# Add any other libraries your specialist agents or tools might need
+# (e.g., beautifulsoup4 for a web scraper agent)

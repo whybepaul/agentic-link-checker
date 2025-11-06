@@ -1,0 +1,22 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore local environment
+.env
+
+# --- AGENTIC WORKFLOW ---
+# ------------------------
+# Ignore the AI's temporary "thinking" sandbox
+/.temp_work/
+
+# Ignore all archived runs and logs
+/output/
